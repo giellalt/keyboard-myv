@@ -11,6 +11,9 @@ android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-myv?channel=nightly&platform=mobile
     spellerPath: myv.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-myv
+    proofingTag: myv
   primary:
     layers:
       default: |
@@ -35,6 +38,9 @@ iOS:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-myv?channel=nightly&platform=mobile
     spellerPath: myv.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-myv
+    proofingTag: myv
   primary:
     layers:
       default: |
